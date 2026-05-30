@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Notes</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header>
+    <h1>Notepad library</h1>
+  </header>
+
+  <main>
+    <section id="authSection" class="card">
+      <h2>Login</h2>
+
+      <div class="stack">
+        <input id="emailInput" type="email" placeholder="Email" />
+        <input id="passwordInput" type="password" placeholder="Password" />
+        <button id="loginButton">Login</button>
+      </div>
+    </section>
+
+    <section id="appSection" hidden>
+      <section class="card">
+        <div class="category-header">
+          <h2>Add Category</h2>
+          <button id="logoutButton" class="delete">Logout</button>
+        </div>
+
+        <div class="row">
+          <input id="categoryName" type="text" placeholder="Example: World" />
+          <button id="addCategoryButton">Add</button>
+        </div>
+      </section>
+
+      <section id="categories"></section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
